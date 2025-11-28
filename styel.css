@@ -1,0 +1,185 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #000000;
+    padding: 30px;
+}
+
+.link {
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #000000;
+    color: white;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+.za {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.movi {
+    color: aqua;
+}
+.pi {
+    color: rgb(191, 191, 191);
+}
+
+.about img {
+    margin-top: 10px;
+    display: flex;
+    margin-bottom: 40px;
+    width: 300px;
+    height: 300px;
+}
+
+.chiziq {
+    width: 80px;
+    height: 2px;
+    background-color: #05ffcd;
+    margin-bottom: 40px;
+    border-radius: 5px;
+    margin-top: 50px;
+    margin-left: 30px;
+}
+
+.hello {
+    flex-wrap: wrap;
+    background-color: #000000;
+    color: white;
+    padding: 10px;
+    width: 60%;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 20px;
+    height: auto;
+    margin-bottom: 10px;
+    border: 2px solid aqua;
+}
+
+.section2 {
+    display: flex;
+    align-items: center;
+    border: #02fceb;
+    gap: 50px;
+    padding: 30px;
+    justify-content: space-between;
+}
+
+.section2 img {
+    height: 470px;
+    width: 600px;
+    
+}
+
+.btn {
+    background-color: white;
+    color: black;
+    width: 150px;
+    padding: 10px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 20px;
+    margin-top: 30px;
+    font-weight: bold;
+    font-size: 20px;
+    border: 2px solid aqua;
+}
+
+
+.btn:hover {
+    background-color: #02fceb;
+    color: black;
+    border: 10px solid white;
+
+}
+
+.gamburger {
+    padding: 10px;
+    display: none;
+}
+.movi {
+    margin-bottom: 10px;
+}
+
+.lined {
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+.ha {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+.h2 {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 40px;
+    margin-right: 200px;
+}
+
+footer {
+    background-color: #000000;
+    height: 300px;
+    padding: 30px;
+}
+
+.my {
+    margin-bottom: 20px;
+}
+
+.hi {
+    font-size: 50px;
+}
+@media (max-width: 700px) {
+    nav {
+        display: none;
+    }
+
+    .gamburger {
+        display: block;
+    }
+
+    h1 {
+        font-size: 50px;
+    }
+
+    .about {
+        padding: 50px 20px;
+    }
+
+    .section2 {
+        flex-direction: column;
+    }
+
+}
+
+.qushimcha {
+    font-size: 30px;
+        
+}
+footer button {
+    width: 50px;
+    margin-bottom: 200px;
+    background-color: black;
+    color: aliceblue;
+}
+.tugma {
+    margin-top: 20px;
+    padding: 5px;
+    margin-left: 10px;
+}
+.po {
+    bottom: hh;
+}
